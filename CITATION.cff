@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or its frozen derived outputs, please cite the archived software release and the associated manuscript."
+title: "Skin ageing and TCM transcriptome analysis: reproducibility package"
+type: software
+version: 1.0.0
+date-released: 2026-08-25
+authors:
+  - family-names: "liqingxie"
+repository-code: "https://github.com/liqingxie/skin-aging-tcm-transcriptome"
+license: MIT
+

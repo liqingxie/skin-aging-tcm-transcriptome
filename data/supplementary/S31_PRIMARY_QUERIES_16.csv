@@ -1,0 +1,17 @@
+query_id,source_dataset,query_mode,raw_up_or_positive,raw_down_or_negative,mapped_full_up_or_positive,mapped_full_down_or_negative,landmark_up_or_positive,landmark_down_or_negative,inferred_up_or_positive,inferred_down_or_negative,unmapped_count,duplicate_gene_count,up_down_overlap_count,zero_weight_mapped_count,all_ids_in_GCTX,direction_clear,full_space_eligibility
+A1_50,GSE226189,geneSet,50,50,35,20,1,0,34,20,45,0,0,0,YES,YES,PASS
+A1_100,GSE226189,geneSet,100,100,69,43,1,1,68,42,88,0,0,0,YES,YES,PASS
+A1_150,GSE226189,geneSet,150,150,89,59,1,1,88,58,152,0,0,0,YES,YES,PASS
+A2_FULL,GSE226189,geneSet,50,23,34,10,1,0,33,10,29,0,0,0,YES,YES,PASS
+A2_BALANCED,GSE226189,geneSet,23,23,17,10,0,0,17,10,19,0,0,0,YES,YES,PASS
+A3_500,GSE226189,weighted,308,192,206,73,17,4,189,69,221,0,0,0,YES,YES,PASS
+A3_1000,GSE226189,weighted,604,396,389,150,35,7,354,143,461,0,0,0,YES,YES,PASS
+A3_2000,GSE226189,weighted,1191,809,752,313,78,17,674,296,935,0,0,0,YES,YES,PASS
+A3_FULL,GSE226189,weighted,9955,11217,5174,5266,470,467,4704,4799,10732,0,0,2,YES,NO,FAIL
+B_SET_50,GSE85358,geneSet,50,50,38,39,4,4,34,35,23,0,0,0,YES,YES,PASS
+B_SET_100,GSE85358,geneSet,100,100,72,79,4,9,68,70,49,0,0,0,YES,YES,PASS
+B_SET_150,GSE85358,geneSet,150,150,106,118,7,18,99,100,76,0,0,0,YES,YES,PASS
+B_WEIGHTED_500,GSE85358,weighted,244,256,171,196,16,26,155,170,133,0,0,0,YES,YES,PASS
+B_WEIGHTED_1000,GSE85358,weighted,538,462,391,347,38,42,353,305,262,0,0,0,YES,YES,PASS
+B_WEIGHTED_2000,GSE85358,weighted,1102,898,801,663,91,81,710,582,536,0,0,0,YES,YES,PASS
+C3_SET,multi-cohort,geneSet,138,40,106,24,17,3,89,21,48,0,0,0,YES,YES,PASS

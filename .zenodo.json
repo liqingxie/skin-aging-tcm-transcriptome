@@ -1,0 +1,12 @@
+{
+  "title": "Skin ageing and TCM transcriptome analysis: reproducibility package",
+  "description": "Analysis scripts, frozen derived result tables, figure source data, and environment records for a human skin ageing transcriptome and traditional Chinese medicine compound study.",
+  "creators": [
+    {"name": "liqingxie"}
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "keywords": ["skin ageing", "transcriptomics", "traditional Chinese medicine", "LINCS", "L1000", "bioinformatics"]
+}
+

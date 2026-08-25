@@ -1,0 +1,106 @@
+analysis,compound_id,stratum,evaluable_queries,median_reversal_score,notes
+CELL_STRATA,TCMEXP-0026,A375,16,0.008726895412060884,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0026,HA1E,16,0.021511116738111232,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0026,HELA,16,-0.013917120014725183,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0026,HT29,16,-0.02810458458259133,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0026,MCF7,16,0.010057346380534054,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0026,PC3,16,-0.056977957456411904,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0026,YAPC,16,0.015225910652901093,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,A375,16,-0.031111553493291057,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,A549,16,-0.011333410449000828,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,ASC,16,-0.04185872710442427,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,ASC.C,16,0.026607054635730112,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,CD34,16,-0.00411103592587535,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,HA1E,16,-0.009179817157772639,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,HCC515,16,-0.03206070261863529,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,HELA,16,-0.04205218791395059,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,HEPG2,16,0.008404477044322498,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,HME1,16,-0.025368559323919876,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,HT29,16,-0.009840309684127215,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,HUVEC,16,-0.06069827720484064,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,MCF7,16,-0.01390543404785768,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,NEU,16,0.04879880400285046,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,NPC,16,-0.01991834448633306,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,NPC.CAS9,16,-0.055917214870554004,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,NPC.TAK,16,-0.014158761044820924,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,PC3,16,-0.03461699572220399,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,SKL,16,-0.026559839065451077,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,SKL.C,16,-0.03759359170051649,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0065,YAPC,16,0.008900488833663093,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0085,A375,16,-0.016645091013964927,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0085,HA1E,16,0.018630748968758958,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0085,HELA,16,-0.06282749019912712,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0085,HT29,16,-0.012894486618346104,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0085,MCF7,16,-0.01819056350054491,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0085,PC3,16,-0.011662126856330113,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0085,YAPC,16,0.018735455347378503,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0091,A375,16,-0.01804387385808935,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0091,HA1E,16,0.016527556898900866,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0091,HELA,16,0.006537657873501784,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0091,HT29,16,-0.023538940882293427,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0091,MCF7,16,-0.00562583334975836,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0091,PC3,16,-0.046716509643622305,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0091,YAPC,16,0.0014116637759693865,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0104,A375,16,-0.004660184390458629,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0104,HA1E,16,-0.027193454293797253,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0104,HELA,16,0.04236280449823751,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0104,HT29,16,-0.04826423552747656,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0104,MCF7,16,0.05072329124971484,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0104,PC3,16,-0.007742452310425843,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0104,YAPC,16,0.019675177999605206,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0113,A375,16,-0.025312372807103824,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0113,HA1E,16,-0.04605917342487104,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0113,HELA,16,-0.06441840421555388,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0113,HT29,16,-0.05654414405842179,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0113,MCF7,16,0.0035585319961527907,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0113,PC3,16,-0.0011337916657072709,descriptive prespecified sensitivity
+CELL_STRATA,TCMEXP-0113,YAPC,16,-0.07452882349497043,descriptive prespecified sensitivity
+TIME_STRATA,TCMEXP-0026,24 h,16,-0.0030006142961683455,descriptive prespecified sensitivity
+TIME_STRATA,TCMEXP-0065,24 h,16,-0.025769729498808333,descriptive prespecified sensitivity
+TIME_STRATA,TCMEXP-0065,6 h,16,-0.009280898866663018,descriptive prespecified sensitivity
+TIME_STRATA,TCMEXP-0085,24 h,16,-0.014011636394149742,descriptive prespecified sensitivity
+TIME_STRATA,TCMEXP-0091,24 h,16,-0.007438358857607942,descriptive prespecified sensitivity
+TIME_STRATA,TCMEXP-0104,24 h,16,-0.0016656256893073582,descriptive prespecified sensitivity
+TIME_STRATA,TCMEXP-0113,24 h,16,-0.03948851320715541,descriptive prespecified sensitivity
+DOSE_STRATA,TCMEXP-0026,LOW,16,-0.0002100786244233207,pre-score metadata median cutpoint=0.74 um
+DOSE_STRATA,TCMEXP-0026,HIGH,16,-0.002725208734922597,pre-score metadata median cutpoint=0.74 um
+DOSE_STRATA,TCMEXP-0065,LOW,16,-0.024574441628231015,pre-score metadata median cutpoint=0.74 um
+DOSE_STRATA,TCMEXP-0065,HIGH,16,-0.026198822339998838,pre-score metadata median cutpoint=0.74 um
+DOSE_STRATA,TCMEXP-0085,LOW,16,-0.02502932729305196,pre-score metadata median cutpoint=0.74 um
+DOSE_STRATA,TCMEXP-0085,HIGH,16,-0.006258186124869424,pre-score metadata median cutpoint=0.74 um
+DOSE_STRATA,TCMEXP-0091,LOW,16,-0.005538406205503882,pre-score metadata median cutpoint=0.74 um
+DOSE_STRATA,TCMEXP-0091,HIGH,16,-0.006302123336043158,pre-score metadata median cutpoint=0.74 um
+DOSE_STRATA,TCMEXP-0104,LOW,16,0.02630094085795083,pre-score metadata median cutpoint=0.74 um
+DOSE_STRATA,TCMEXP-0104,HIGH,16,-0.015037970367046693,pre-score metadata median cutpoint=0.74 um
+DOSE_STRATA,TCMEXP-0113,LOW,16,-0.0413298164526949,pre-score metadata median cutpoint=0.74 um
+DOSE_STRATA,TCMEXP-0113,HIGH,16,-0.010627864464593191,pre-score metadata median cutpoint=0.74 um
+LANDMARK_ONLY,TCMEXP-0026,A3_2000,1,-0.0023192593837812452,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0065,A3_2000,1,-0.0005192404130777134,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0085,A3_2000,1,0.02209034362823351,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0091,A3_2000,1,0.09026665939375686,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0104,A3_2000,1,0.0099674955181203,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0113,A3_2000,1,0.017421551087632076,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0026,A3_FULL,1,0.0005953453074767333,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0065,A3_FULL,1,0.009587305348980826,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0085,A3_FULL,1,0.017236782192490016,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0091,A3_FULL,1,0.01783933103268175,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0104,A3_FULL,1,0.020373230468462095,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0113,A3_FULL,1,0.03109586539176693,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0026,B_WEIGHTED_500,1,-0.03575800969803715,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0065,B_WEIGHTED_500,1,0.052482095538100244,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0085,B_WEIGHTED_500,1,0.07841507426799009,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0091,B_WEIGHTED_500,1,0.08938482377365886,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0104,B_WEIGHTED_500,1,-0.0972960481542415,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0113,B_WEIGHTED_500,1,0.012061733326019515,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0026,B_WEIGHTED_1000,1,0.022828020661461643,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0065,B_WEIGHTED_1000,1,0.0031605965124906267,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0085,B_WEIGHTED_1000,1,0.04029517194261006,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0091,B_WEIGHTED_1000,1,-0.02070799890102961,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0104,B_WEIGHTED_1000,1,-0.05392325428843415,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0113,B_WEIGHTED_1000,1,-0.03865071384273172,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0026,B_WEIGHTED_2000,1,0.01868407788469901,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0065,B_WEIGHTED_2000,1,-0.0024832155846547296,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0085,B_WEIGHTED_2000,1,-0.00822974738704848,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0091,B_WEIGHTED_2000,1,-0.006184885653499613,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0104,B_WEIGHTED_2000,1,-0.017968202435574704,technical sensitivity; query met >=10 landmark genes per arm
+LANDMARK_ONLY,TCMEXP-0113,B_WEIGHTED_2000,1,-0.02263111546787268,technical sensitivity; query met >=10 landmark genes per arm

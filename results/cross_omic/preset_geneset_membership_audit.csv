@@ -1,0 +1,16 @@
+record_type,set_name,source_definition,source_member_rows,source_unique_members,duplicate_member_rows,mapped_to_8938_pairs,unmapped_members,overlap_set,overlap_members,frozen_before_phase05_statistics,notes
+SET_SUMMARY,translation,GOBP_CYTOPLASMIC_TRANSLATION,171,171,0,152,19,,,YES,prespecified program set
+SET_SUMMARY,macroautophagy,GOBP_MACROAUTOPHAGY,384,384,0,312,72,,,YES,prespecified program set
+SET_SUMMARY,mTORC1,HALLMARK_MTORC1_SIGNALING,200,200,0,167,33,,,YES,prespecified program set
+SET_SUMMARY,PI3K_AKT_mTOR,HALLMARK_PI3K_AKT_MTOR_SIGNALING,105,105,0,79,26,,,YES,prespecified program set
+SET_SUMMARY,robust_transcriptomic_candidates,STABLE_A_OR_STABLE_B,73,73,0,30,43,,,YES,robust set is selection-conditioned descriptive only
+PAIRWISE_OVERLAP,translation,,,,,,,macroautophagy,1,YES,overlap calculated on source symbols before Phase 05 statistics
+PAIRWISE_OVERLAP,translation,,,,,,,mTORC1,2,YES,overlap calculated on source symbols before Phase 05 statistics
+PAIRWISE_OVERLAP,translation,,,,,,,PI3K_AKT_mTOR,1,YES,overlap calculated on source symbols before Phase 05 statistics
+PAIRWISE_OVERLAP,translation,,,,,,,robust_transcriptomic_candidates,0,YES,overlap calculated on source symbols before Phase 05 statistics
+PAIRWISE_OVERLAP,macroautophagy,,,,,,,mTORC1,9,YES,overlap calculated on source symbols before Phase 05 statistics
+PAIRWISE_OVERLAP,macroautophagy,,,,,,,PI3K_AKT_mTOR,11,YES,overlap calculated on source symbols before Phase 05 statistics
+PAIRWISE_OVERLAP,macroautophagy,,,,,,,robust_transcriptomic_candidates,2,YES,overlap calculated on source symbols before Phase 05 statistics
+PAIRWISE_OVERLAP,mTORC1,,,,,,,PI3K_AKT_mTOR,21,YES,overlap calculated on source symbols before Phase 05 statistics
+PAIRWISE_OVERLAP,mTORC1,,,,,,,robust_transcriptomic_candidates,0,YES,overlap calculated on source symbols before Phase 05 statistics
+PAIRWISE_OVERLAP,PI3K_AKT_mTOR,,,,,,,robust_transcriptomic_candidates,0,YES,overlap calculated on source symbols before Phase 05 statistics

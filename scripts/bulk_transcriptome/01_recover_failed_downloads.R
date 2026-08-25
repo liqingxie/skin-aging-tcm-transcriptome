@@ -1,0 +1,11 @@
+options(stringsAsFactors=FALSE)
+dir.create('11_phase2_input/GSE226189/counts',recursive=TRUE,showWarnings=FALSE)
+dir.create('11_phase2_input/GSE85358',recursive=TRUE,showWarnings=FALSE)
+dir.create('11_phase2_input/GSE39170',recursive=TRUE,showWarnings=FALSE)
+z <- readLines(gzfile('03_processed_data/geo_metadata/GSE226189_family.soft.gz'),warn=FALSE)
+u <- sub('^!Sample_supplementary_file_2 = ftp://','https://',grep('^!Sample_supplementary_file_2 = .*geneCOUNT',z,value=TRUE))
+cfg <- unlist(lapply(u,function(x)c(paste0('url = "',x,'"'),paste0('output = "11_phase2_input/GSE226189/counts/',basename(x),'"'))))
+writeLines(cfg,'17_phase2_logs/GSE226189_curl_config.txt')
+urls <- data.frame(dataset_id='GSE226189',url=u,expected_file=basename(u),stringsAsFactors=FALSE)
+write.csv(urls,'11_phase2_input/GSE226189_expected_files.csv',row.names=FALSE)
+

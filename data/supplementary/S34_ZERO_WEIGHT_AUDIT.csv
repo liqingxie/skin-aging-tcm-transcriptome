@@ -1,0 +1,3 @@
+query_id,gene_symbol,entrez_id,frozen_weight,exact_zero,classification,included_up_arm,included_down_arm,included_score
+A3_FULL,EIF1AY,9086,0,YES,ZERO_WEIGHT_AUDIT_ONLY,NO,NO,NO
+A3_FULL,HP,3240,0,YES,ZERO_WEIGHT_AUDIT_ONLY,NO,NO,NO

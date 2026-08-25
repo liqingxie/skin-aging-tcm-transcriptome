@@ -1,0 +1,7 @@
+analysis_set,n_unique_gene_protein_mappings,n_detected_proteins,n_direction_concordant,percent_direction_concordant,n_both_FDR05,n_both_FDR05_direction_concordant,n_both_FDR05_direction_discordant,n_protein_only_FDR05,n_transcript_only_FDR05
+ALL_UNIQUE_MAPPINGS,8938,8938,4719,52.79704631908705,0,0,0,263,0
+Ribosome_or_translation__GOBP_CYTOPLASMIC_TRANSLATION,152,152,104,68.42105263157895,0,0,0,7,0
+Macroautophagy__GOBP_MACROAUTOPHAGY,312,312,182,58.333333333333336,0,0,0,13,0
+mTORC1__HALLMARK_MTORC1_SIGNALING,167,167,94,56.287425149700596,0,0,0,7,0
+PI3K_AKT_mTOR__HALLMARK_PI3K_AKT_MTOR_SIGNALING,79,79,45,56.9620253164557,0,0,0,3,0
+Robust_age_related_candidates__STABLE_A_OR_STABLE_B,30,30,23,76.66666666666667,0,0,0,4,0

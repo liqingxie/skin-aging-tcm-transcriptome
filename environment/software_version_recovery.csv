@@ -1,0 +1,8 @@
+SOFTWARE,VERSION,EVIDENCE_FILE,STATUS
+fgsea,UNVERIFIED,"PHASE2_R_sessionInfo.txt; PHASE2_5_R_sessionInfo.txt; 12_phase2_scripts/lib_phase2.R; METHODS_FINAL_REAUDIT_SOFTWARE_STATUS.csv",UNVERIFIED
+GSVA,UNVERIFIED,"PHASE2_5_R_sessionInfo.txt; 20_phase2_5_scripts/04_rerun_GSE85358_gene_level.R; METHODS_FINAL_REAUDIT_SOFTWARE_STATUS.csv",UNVERIFIED
+msigdbr,UNVERIFIED,"PHASE2_R_sessionInfo.txt; 12_phase2_scripts/lib_phase2.R; METHODS_FINAL_REAUDIT_SOFTWARE_STATUS.csv",UNVERIFIED
+GEOquery,UNVERIFIED,"PHASE2_R_sessionInfo.txt; 12_phase2_scripts/lib_phase2.R; METHODS_FINAL_REAUDIT_SOFTWARE_STATUS.csv",UNVERIFIED
+Python,3.12.13,"PHASE3_Python_session.txt; PHASE3B_Python_session.txt",VERIFIED
+requests,2.34.2,"PHASE3_Python_session.txt; PHASE3B_Python_session.txt",VERIFIED
+pandas,3.0.1,"PHASE3_Python_session.txt; PHASE3B_Python_session.txt",VERIFIED

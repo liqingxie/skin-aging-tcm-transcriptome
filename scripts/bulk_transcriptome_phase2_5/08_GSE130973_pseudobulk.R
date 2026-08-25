@@ -1,0 +1,3 @@
+write.csv(data.frame(status='NOT_RUN',reason='Author object download unresolved; no cell-level or donor-level result fabricated',young_donors=2,old_donors=3,underpowered=TRUE),'22_phase2_5_results/GSE130973_DONOR_CELLTYPE_COUNTS.csv',row.names=FALSE)
+for(f in c('GSE130973_PSEUDOBULK_RESULTS.csv','GSE130973_CELLTYPE_PATHWAY_EFFECTS.csv','GSE130973_FIBROBLAST_SUBTYPE_EFFECTS.csv','GSE130973_SUPPORT_MATRIX.csv'))write.csv(data.frame(status='NOT_RUN',reason='DOWNLOAD_UNRESOLVED',young_donors=2,old_donors=3,main_threshold_cells=50,sensitivity_threshold_cells=100,evidence_tier='Tier 3 unresolved',underpowered=TRUE),file.path('22_phase2_5_results',f),row.names=FALSE)
+
